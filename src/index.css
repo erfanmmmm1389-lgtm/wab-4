@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-background: #FAF8F5;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #F7F3EE;
+    --color-text: #232120;
+    --color-muted: #736E6A;
+    --color-blue: #6B9AC4;
+    --color-yellow: #F4C95D;
+    --color-coral: #E76F51;
+    --color-lavender: #A288E3;
+    --color-mint: #67B99A;
+    --color-border: #E8E2DA;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D2C9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4BCB1;
+}
+
+/* Tabular numbers for price alignments */
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Gentle bounce animation for micro-interactions */
+@keyframes bounceSubtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce-subtle {
+  animation: bounceSubtle 1.8s infinite ease-in-out;
+}

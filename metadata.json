@@ -1,0 +1,6 @@
+{
+  "name": "MIMO | فروشگاه اسباب‌بازی و اکسسوری‌های بامزه",
+  "description": "فروشگاه آنلاین اسباب‌بازی‌های خاص، فیگورهای کلکسیونی، عروسک‌های دوست‌داشتنی و اکسسوری‌های رومیزی و اتاق میمو (MIMO)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
