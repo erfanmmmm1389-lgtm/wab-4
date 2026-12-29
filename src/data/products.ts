@@ -1,10 +1,14 @@
+import asset1 from '../assets/images/mimo_hero_toys_1791048375685.jpg';
+import asset2 from '../assets/images/mimo_cute_small_1791048387657.jpg';
+import asset3 from '../assets/images/mimo_room_decor_1791048399370.jpg';
+import asset4 from '../assets/images/mimo_gift_box_1791048409426.jpg';
 import { Product } from '../types';
 
 // Real generated assets from AI Studio
-export const HERO_IMAGE = '/src/assets/images/mimo_hero_toys_1791048375685.jpg';
-export const CUTE_SMALL_IMAGE = '/src/assets/images/mimo_cute_small_1791048387657.jpg';
-export const ROOM_DECOR_IMAGE = '/src/assets/images/mimo_room_decor_1791048399370.jpg';
-export const GIFT_BOX_IMAGE = '/src/assets/images/mimo_gift_box_1791048409426.jpg';
+export const HERO_IMAGE = asset1;
+export const CUTE_SMALL_IMAGE = asset2;
+export const ROOM_DECOR_IMAGE = asset3;
+export const GIFT_BOX_IMAGE = asset4;
 
 export const PRODUCTS: Product[] = [
   {
